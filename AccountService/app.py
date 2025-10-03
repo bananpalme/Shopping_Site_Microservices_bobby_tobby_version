@@ -52,7 +52,7 @@ def view_profile():
     user = find_user_by_username(data)
     if not user:
         return jsonify({'message': 'User not found'}), 404
-
+    
     return jsonify(users_db), 200
 
 @app.route('/profile', methods=['PUT'])

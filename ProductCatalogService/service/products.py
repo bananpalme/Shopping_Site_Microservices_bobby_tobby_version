@@ -1,7 +1,7 @@
 import requests
 import json
 
-PRODUCTS_API_URL = 'https://dummyjson.com/products/category/smartphones'
+PRODUCTS_API_URL = 'https://dummyjson.com/products/category/kitchen-accessories'
 
 def fetch_products():
     response = requests.get(PRODUCTS_API_URL)
@@ -13,7 +13,6 @@ def fetch_products():
         
         filtered_products = [
             {
-                "brand": product["brand"],
                 "category": product["category"],
                 "description": product["description"],
                 "dimensions": product["dimensions"],

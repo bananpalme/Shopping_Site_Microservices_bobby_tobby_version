@@ -5,7 +5,7 @@ import requests
 st.set_page_config(page_title="Product Catalog", layout="centered")
 
 # Title
-st.title("Product Catalog")
+st.title("Yooo! i just looted some random persons kitchen, look at what I got")
 
 # Product Catalog Service URL
 PRODUCT_SERVICE_URL = "http://pro:5000/products"
@@ -28,7 +28,7 @@ for product in products:
             # Display product details
             st.subheader(product['title'])
             st.write(f"**Pris:** {product['dkk_price']} kr.")
-            st.write(f"**Mærke:** {product['brand']}")
+            st.write(f"**Vægt:** {product['weight']}")
             st.write(f"**Kategori:** {product['category']}")
 
             if 'description' in product:
